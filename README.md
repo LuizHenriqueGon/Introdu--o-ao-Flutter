@@ -73,7 +73,7 @@ Navegue até a pasta do projeto através do terminal e execute o app:
 
 ```bash
 # Clone o repositório
-git clone [https://github.com/SEU_USUARIO/introducao-ao-flutter.git](https://github.com/SEU_USUARIO/introducao-ao-flutter.git)
+git clone [https://github.com/LuizHenriqueGon/introducao-ao-flutter.git](https://github.com/LuizHenriqueGon/introducao-ao-flutter.git)
 
 # Acesse o diretório do exercício desejado (ex: Exercício 5)
 cd "Exercicios 5/flutter_application_1"
